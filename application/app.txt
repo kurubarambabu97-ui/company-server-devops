@@ -1,0 +1,3 @@
+My first DevOps project
+Hard link practical test
+Company application is running
